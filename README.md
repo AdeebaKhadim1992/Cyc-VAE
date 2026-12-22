@@ -5,8 +5,10 @@ Cyclic peptides are considered next-generation therapeutics because of their hig
 
 Authors
 
-Adeeba Khadim, Alexey Tarabarov, Zubia Gulzar, Syed Najeeb uz Zaman Haider, Chuanguang Qin*
+Adeeba Khadim#, Alexey Tarabarov#, Zubia Gulzar, Syed Najeeb uz Zaman Haider, Chuanguang Qin*
 
 School of Chemistry and Chemical Engineering, Northwestern Polytechnical University, Xi’an, Shaanxi 710129, P. R. China
+
+#Contributed equally and can be considered co-first authors
 
 *Corresponding author E-mail address: qinchg@nwpu.edu.cn (Chuanguang Qin)
