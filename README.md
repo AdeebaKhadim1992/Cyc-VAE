@@ -8,5 +8,4 @@ Adeeba Khadim, Alexey Tarabarov, Zubia Gulzar, Syed Najeeb uz Zaman Haider, Chua
 
 School of Chemistry and Chemical Engineering, Northwestern Polytechnical University, Xi’an, Shaanxi 710129, P. R. China
 
-* Corresponding author
-E-mail address: qinchg@nwpu.edu.cn (Chuanguang Qin)
+*Corresponding author E-mail address: qinchg@nwpu.edu.cn (Chuanguang Qin)
